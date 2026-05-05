@@ -1,0 +1,1115 @@
+(export
+	(version "E")
+	(design
+		(source "/Users/perry/Desktop/WaterFlowMonitor/WaterFlowMonitor.kicad_sch")
+		(date "2026-05-05T08:56:37")
+		(tool "Eeschema 10.0.1")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "WaterFlowMonitor")
+				(company)
+				(rev)
+				(date)
+				(source "WaterFlowMonitor.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "J1")
+			(value "WaterFlow_Sensor")
+			(footprint "WaterFlow:KF2EDG-3P")
+			(fields
+				(field
+					(name "Footprint") "WaterFlow:KF2EDG-3P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "WaterFlow")
+				(part "KF2EDG-3P")
+				(description "KF2EDG 3-pin screw terminal block, 2.54mm pitch")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value "WaterFlowMonitor.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "88d4e851-7065-4bc7-a4b7-3dc26cea46df")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "UART_Connector")
+			(footprint "WaterFlow:KF2EDG-3P")
+			(fields
+				(field
+					(name "Footprint") "WaterFlow:KF2EDG-3P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "WaterFlow")
+				(part "KF2EDG-3P")
+				(description "KF2EDG 3-pin screw terminal block, 2.54mm pitch")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value "WaterFlowMonitor.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "571510c8-e1df-47e9-9ec5-d8655306141b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "Relay_Output")
+			(footprint "WaterFlow:KF2EDG-2P")
+			(fields
+				(field
+					(name "Footprint") "WaterFlow:KF2EDG-2P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "WaterFlow")
+				(part "KF2EDG-2P")
+				(description "KF2EDG 2-pin screw terminal block, 2.54mm pitch")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value "WaterFlowMonitor.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ca09b7f2-00b1-445b-aaab-a8522a8d7bf7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "K1")
+			(value "RelayModule-1CH")
+			(footprint "WaterFlow:RelayModule-1CH")
+			(fields
+				(field
+					(name "Footprint") "WaterFlow:RelayModule-1CH")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "WaterFlow")
+				(part "RelayModule-1CH")
+				(description "Single-channel relay module, DC 3.3-5V control, with optocoupler isolation")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value "WaterFlowMonitor.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "33d5f917-1a4a-4aa6-9197-76fc1a250606")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "10K")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "ki_fp_filters") "R_*")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value "WaterFlowMonitor.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "43d14bfe-2bb7-48ac-83ba-f6a571b566da")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "10K")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(fields
+				(field
+					(name "ki_fp_filters") "R_*")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value "WaterFlowMonitor.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8235e4ac-c390-4e54-8b3a-1cc675f4842c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "S1")
+			(value "WaterLeakElectrode")
+			(footprint "WaterFlow:WaterLeakElectrode")
+			(fields
+				(field
+					(name "Footprint") "WaterFlow:WaterLeakElectrode")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "WaterFlow")
+				(part "WaterLeakElectrode")
+				(description "Stainless steel water leak detection electrode, two probe terminals")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value "WaterFlowMonitor.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d7bcd78b-63b6-42f0-a044-c02bfbc3770c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "ESP32-C3-0.42OLED")
+			(footprint "WaterFlow:ESP32-C3-0.42OLED")
+			(fields
+				(field
+					(name "Footprint") "WaterFlow:ESP32-C3-0.42OLED")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "WaterFlow")
+				(part "ESP32-C3-0.42OLED")
+				(description "ESP32-C3 0.42inch OLED Development Board (01Space C3F4H4), USB-C, 16-pin 2.54mm pitch")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value "WaterFlowMonitor.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "338ba2a1-b257-4e73-a77d-f5a13a4a6677")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "WaterFlow")
+			(part "ESP32-C3-0.42OLED")
+			(description "ESP32-C3 0.42inch OLED Development Board (01Space C3F4H4), USB-C, 16-pin 2.54mm pitch")
+			(docs "https://github.com/01Space/ESP32-C3-0.42OLED")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ESP32-C3-0.42OLED")
+				(field
+					(name "Footprint") "WaterFlow:ESP32-C3-0.42OLED")
+				(field
+					(name "Datasheet") "https://github.com/01Space/ESP32-C3-0.42OLED")
+				(field
+					(name "Description") "ESP32-C3 0.42inch OLED Development Board (01Space C3F4H4), USB-C, 16-pin 2.54mm pitch")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "5V")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GPO0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "GPO1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "GPO2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "GPO3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "GPO4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "GPO5{slash}SDA")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "GPO6{slash}SCL")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "3V3")
+					(type "power_in")
+				)
+				(pin
+					(num "10")
+					(name "GPO10{slash}RX")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "GPO20{slash}TX")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "GPO21")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "14")
+					(name "GPO9{slash}BOOT")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "GPO8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "WaterFlow")
+			(part "KF2EDG-2P")
+			(description "KF2EDG 2-pin screw terminal block, 2.54mm pitch")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "KF2EDG-2P")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "KF2EDG 2-pin screw terminal block, 2.54mm pitch")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "WaterFlow")
+			(part "KF2EDG-3P")
+			(description "KF2EDG 3-pin screw terminal block, 2.54mm pitch")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "KF2EDG-3P")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "KF2EDG 3-pin screw terminal block, 2.54mm pitch")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "WaterFlow")
+			(part "RelayModule-1CH")
+			(description "Single-channel relay module, DC 3.3-5V control, with optocoupler isolation")
+			(fields
+				(field
+					(name "Reference") "K")
+				(field
+					(name "Value") "RelayModule-1CH")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Single-channel relay module, DC 3.3-5V control, with optocoupler isolation")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "IN")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "COM")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "NO")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "NC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "WaterFlow")
+			(part "WaterLeakElectrode")
+			(description "Stainless steel water leak detection electrode, two probe terminals")
+			(fields
+				(field
+					(name "Reference") "S")
+				(field
+					(name "Value") "WaterLeakElectrode")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Stainless steel water leak detection electrode, two probe terminals")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "WaterFlow")
+			(uri "${KIPRJMOD}/WaterFlow.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "3V3_9")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "+5V")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "2")
+				(pinfunction "VCC_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "5V_1")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "FLOW_SIG")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "GPO1_3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "4")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "S1")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "GND_13")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "GND_16")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "5")
+			(name "GPO3")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "GPO3_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "6")
+			(name "I2C_SCL")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "GPO6{slash}SCL_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "7")
+			(name "I2C_SDA")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "GPO5{slash}SDA_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "LEAK_SIG")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "S1")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "GPO4_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "RELAY_COM")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "4")
+				(pinfunction "COM_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "RELAY_NO")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "5")
+				(pinfunction "NO_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "RELAY_SIG")
+			(class "Default")
+			(node
+				(ref "K1")
+				(pin "1")
+				(pinfunction "IN_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "GPO2_4")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "UART_RX")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "GPO10{slash}RX_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "UART_TX")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "GPO20{slash}TX_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "14")
+			(name "unconnected-(K1-NC-Pad6)")
+			(class "Default")
+			(node
+				(ref "K1")
+				(pin "6")
+				(pinfunction "NC_6")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "15")
+			(name "unconnected-(U1-GPO0-Pad2)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "GPO0_2")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "16")
+			(name "unconnected-(U1-GPO8-Pad15)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "GPO8_15")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "17")
+			(name "unconnected-(U1-GPO9{slash}BOOT-Pad14)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "GPO9{slash}BOOT_14")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "18")
+			(name "unconnected-(U1-GPO21-Pad12)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "GPO21_12")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+	)
+)

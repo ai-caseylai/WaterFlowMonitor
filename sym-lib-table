@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib
+		(name "WaterFlow")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/WaterFlow.kicad_sym")
+		(options "")
+		(descr "WaterFlow Monitor custom symbols")
+	)
+)

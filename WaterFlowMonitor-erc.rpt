@@ -1,0 +1,20 @@
+ERC report (2026-05-05T08:56:11, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(121.92 mm, 106.68 mm): 全域標籤 'GPO3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(121.92 mm, 111.76 mm): 全域標籤 'I2C_SDA'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(121.92 mm, 114.30 mm): 全域標籤 'I2C_SCL'
+
+ ** ERC messages: 3  Errors 0  Warnings 3
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - Assigned footprint doesn't match footprint filters

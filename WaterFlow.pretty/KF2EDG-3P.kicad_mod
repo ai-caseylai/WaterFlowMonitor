@@ -1,0 +1,94 @@
+(footprint "WaterFlow:KF2EDG-3P"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8")
+	(layer "F.Cu")
+	(descr "KF2EDG-3P")
+	(property "Reference" "J"
+		(at 0 -3.5 0)
+		(layer "F.SilkS")
+		(uuid "4b6aaf0a-dd1f-4a5e-b1e4-632f15205150")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "KF2EDG-3P"
+		(at 0 3.5 0)
+		(layer "F.Fab")
+		(uuid "c58a0b9b-1f4f-43df-8cdd-57e3badccf3c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.54 -2.5)
+		(end 4.54 -2.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d9fc6674-87cd-4b4d-8f79-8ecce774a2b9")
+	)
+	(fp_line
+		(start -4.54 2.5)
+		(end 4.54 2.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "fc22ffe8-4233-44ff-a647-7da1dad02cdf")
+	)
+	(fp_line
+		(start -4.54 -2.5)
+		(end -4.54 2.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2eebb4bd-10e1-42e9-84b0-7f1cac53aaf4")
+	)
+	(fp_line
+		(start 4.54 -2.5)
+		(end 4.54 2.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "33a93de1-2306-402e-ae5e-f0435f32a0e3")
+	)
+  (pad "1" thru_hole circle
+    (at -2.54 0)
+    (size 1.8 1.8)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+    (uuid "cf85a5c9-4a7f-47fd-9e05-ee9a9dc1e9a5")
+  )
+  (pad "2" thru_hole circle
+    (at 0.0 0)
+    (size 1.8 1.8)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+    (uuid "acf272ba-1cbd-47de-9cf7-0d5ee189ae79")
+  )
+  (pad "3" thru_hole circle
+    (at 2.54 0)
+    (size 1.8 1.8)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+    (uuid "d116b701-ea61-4435-8af5-29e1e8547231")
+  )
+)

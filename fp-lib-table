@@ -1,0 +1,17 @@
+(fp_lib_table
+	(version 7)
+	(lib
+		(name "WaterFlow")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/WaterFlow.pretty")
+		(options "")
+		(descr "WaterFlow Monitor custom footprints")
+	)
+	(lib
+		(name "Resistor_THT")
+		(type "KiCad")
+		(uri "${KICAD10_FOOTPRINT_DIR}/Resistor_THT.pretty")
+		(options "")
+		(descr "Through-hole resistors")
+	)
+)

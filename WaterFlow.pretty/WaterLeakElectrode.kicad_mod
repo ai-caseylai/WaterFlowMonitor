@@ -1,0 +1,86 @@
+(footprint "WaterFlow:WaterLeakElectrode"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8")
+	(layer "F.Cu")
+	(descr "WaterLeakElectrode")
+	(property "Reference" "S"
+		(at 0 -3.5 0)
+		(layer "F.SilkS")
+		(uuid "18f3a754-4182-4992-a16e-7b7c6301be50")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "WaterLeakElectrode"
+		(at 0 3.5 0)
+		(layer "F.Fab")
+		(uuid "20df1962-228c-48a5-bd27-849de0db8138")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -3.27 -2.5)
+		(end 3.27 -2.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cbff4f76-1d03-4587-8906-e88a9d0b9b6e")
+	)
+	(fp_line
+		(start -3.27 2.5)
+		(end 3.27 2.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e111bc27-b804-4fac-89a0-ab531cf48d27")
+	)
+	(fp_line
+		(start -3.27 -2.5)
+		(end -3.27 2.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5686259d-452d-413d-a041-e96fd10fba95")
+	)
+	(fp_line
+		(start 3.27 -2.5)
+		(end 3.27 2.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cf1cb923-a4c7-4099-b321-babbb1c6e741")
+	)
+  (pad "1" thru_hole circle
+    (at -1.27 0)
+    (size 1.8 1.8)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+    (uuid "dfba020d-fa6a-4a81-a7b0-e39da3348efe")
+  )
+  (pad "2" thru_hole circle
+    (at 1.27 0)
+    (size 1.8 1.8)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+    (uuid "31568af9-597b-41ef-9aee-89ad9ead54c1")
+  )
+)
